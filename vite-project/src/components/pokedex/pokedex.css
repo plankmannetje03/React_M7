@@ -1,0 +1,23 @@
+.pokedex-container {
+  background: #0b1120;
+  padding: 20px;
+  border-radius: 10px;
+  border: 1px solid #1f2937;
+  color: white;
+  text-align: center;
+}
+
+.pokemon-img {
+  width: 150px;
+  margin-bottom: 10px;
+}
+
+.pokedex-btn {
+  padding: 10px 20px;
+  border-radius: 8px;
+  border: none;
+  background: #38bdf8;
+  color: #000;
+  cursor: pointer;
+  margin-top: 10px;
+}

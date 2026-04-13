@@ -1,0 +1,13 @@
+.cookie-container {
+  background: #0b1120;
+  padding: 20px;
+  border-radius: 10px;
+  border: 1px solid #1f2937;
+  color: white;
+  text-align: center;
+}
+
+.cookie-img {
+  width: 150px;
+  cursor: pointer;
+}

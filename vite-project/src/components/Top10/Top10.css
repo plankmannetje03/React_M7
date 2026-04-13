@@ -1,0 +1,37 @@
+.top10-container {
+  background: #0b1120;
+  padding: 20px;
+  border-radius: 10px;
+  border: 1px solid #1f2937;
+  color: white;
+}
+
+.top10-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.top10-img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.faq-btn {
+  width: 100%;
+  text-align: left;
+  padding: 10px;
+  background: #111827;
+  border: 1px solid #374151;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.faq-answer {
+  padding: 10px;
+  background: #1f2937;
+  border-radius: 5px;
+  margin-top: 5px;
+}

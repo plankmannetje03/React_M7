@@ -1,0 +1,13 @@
+.aboutme-container {
+    background: #0b1120;
+    padding: 20px;
+    border-radius: 10px;
+    border: 1px solid #1f2937;
+    color: white;
+}
+
+.aboutme-img {
+    width: 150px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
